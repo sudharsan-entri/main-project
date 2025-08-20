@@ -1,0 +1,9 @@
+body { background: #0d0f14; color: #e9eef3; }
+a { text-decoration: none; }
+.card, .navbar, .offcanvas, .modal-content { background-color: #111420; color: #e9eef3; }
+.form-control, .form-select { background: #0e1220; color:#fff; border-color:#27324a; }
+.btn-primary { background-color:#e50914; border-color:#e50914; }
+.badge { font-weight: 500; }
+.footer { padding: 24px 0; color: #98a6b3; border-top: 1px solid #243049; margin-top: 48px; }
+.movie-poster { aspect-ratio: 2/3; object-fit: cover; }
+.hero { background: linear-gradient(45deg, #0f1c2e, #121d2b); padding: 32px 0; border-bottom: 1px solid #243049; }
